@@ -18,7 +18,6 @@
         zmk,physical-layout = &foostan_corne_5col_layout;
     };
 
-/ {
     combos {
         compatible = "zmk,combos";
 
@@ -48,7 +47,7 @@
             bindings = <&kp LC(V)>;
         };
     };
-};
+
 
         keymap {
                 compatible = "zmk,keymap";
