@@ -22,22 +22,26 @@
             key-positions = <0 1>;
             bindings = <&kp ESC>;
         };
-    combo_undo {
+
+        combo_undo {
             timeout-ms = <50>;
             key-positions = <20 21>;
             bindings = <&kp LC(Z)>;
         };
-    combo_cut {
+
+        combo_cut {
             timeout-ms = <50>;
             key-positions = <21 22>;
             bindings = <&kp LC(X) >;
         };
-    combo_copy {
+
+        combo_copy {
             timeout-ms = <50>;
             key-positions = <22 23>;
             bindings = <&kp LC(C)>;
         };
-    combo_paste {
+
+        combo_paste {
             timeout-ms = <50>;
             key-positions = <23 24>;
             bindings = <&kp LC(V)>;
@@ -131,6 +135,5 @@
 &none  &none  &to 0        &none  &none  &none
                         >;
                 };
-            };
-        };
+
 };               
